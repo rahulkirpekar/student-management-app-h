@@ -158,15 +158,15 @@
         <form action="InsertStudentServlet" method="post">
 
             <!-- Full Name -->
-            <label>Full Name ${fullNameError}</label> 
+            <label>Full Name <span class="error">${fullNameError}</span></label> 
             <input type="text" name="fullName">
 
             <!-- Age -->
-            <label>Age ${ageError}</label>
+            <label>Age <span class="error">${ageError}</span></label>
             <input type="number" name="age">
 
             <!-- Course -->
-            <label>Select Course ${courseError}</label>
+            <label>Select Course <span class="error">${courseError}</span></label>
 
             <select name="course">
 
@@ -180,7 +180,7 @@
             </select>
 
             <!-- Gender -->
-            <label>Gender ${genderError}</label>
+            <label>Gender <span class="error">${genderError}</span></label>
 
             <div class="inline-options">
 
@@ -196,7 +196,7 @@
             </div>
 
             <!-- Hobbies -->
-            <label>Hobbies ${hobbyError}</label>
+            <label>Hobbies <span class="error">${hobbyError}</span></label>
 
             <div class="inline-options">
 
@@ -215,19 +215,19 @@
             </div>
 
             <!-- Date of Birth -->
-            <label>Date of Birth ${dobError}</label>
+            <label>Date of Birth <span class="error">${dobError}</span></label>
             <input type="date" name="dob">
 
             <!-- Email -->
-            <label>Email ${emailError}</label>
+            <label>Email <span class="error">${emailError}</span></label>
             <input type="email" name="email">
 
             <!-- Mobile -->
-            <label>Mobile ${mobileError}</label>
+            <label>Mobile <span class="error">${mobileError}</span></label>
             <input type="tel" name="mobile">
 
             <!-- Address -->
-            <label>Address ${addressError}</label>
+            <label>Address <span class="error">${addressError}</span></label>
             <textarea name="address" rows="3"></textarea>
 
             <!-- Buttons -->
