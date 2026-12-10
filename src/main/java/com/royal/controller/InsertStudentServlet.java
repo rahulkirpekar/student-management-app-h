@@ -138,6 +138,11 @@ public class InsertStudentServlet extends HttpServlet
 			request.setAttribute("addressError", "<font color='red'>Please enter valid Address.</font>");
 		}
 		
+		
+		// store sbean into request
+		
+		request.setAttribute("sbean", sbean);
+		
 		RequestDispatcher rd = null;
 		
 		if(flag) 

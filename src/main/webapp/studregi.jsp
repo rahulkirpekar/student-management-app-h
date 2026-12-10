@@ -159,11 +159,11 @@
 
             <!-- Full Name -->
             <label>Full Name <span class="error">${fullNameError}</span></label> 
-            <input type="text" name="fullName">
+            <input type="text" name="fullName" value="${sbean.fullName}">
 
             <!-- Age -->
             <label>Age <span class="error">${ageError}</span></label>
-            <input type="number" name="age">
+            <input type="number" name="age" value="${sbean.age}">
 
             <!-- Course -->
             <label>Select Course <span class="error">${courseError}</span></label>
@@ -216,19 +216,19 @@
 
             <!-- Date of Birth -->
             <label>Date of Birth <span class="error">${dobError}</span></label>
-            <input type="date" name="dob">
+            <input type="date" name="dob" value="${sbean.dob}">
 
             <!-- Email -->
             <label>Email <span class="error">${emailError}</span></label>
-            <input type="email" name="email">
+            <input type="email" name="email" value="${sbean.email}">
 
             <!-- Mobile -->
             <label>Mobile <span class="error">${mobileError}</span></label>
-            <input type="tel" name="mobile">
+            <input type="tel" name="mobile" value="${sbean.mobile}">
 
             <!-- Address -->
             <label>Address <span class="error">${addressError}</span></label>
-            <textarea name="address" rows="3"></textarea>
+            <textarea name="address" rows="3">${sbean.address}</textarea>
 
             <!-- Buttons -->
             <div class="btn-container">
